@@ -1,0 +1,22 @@
+camera:
+  index: 0
+  width: 640
+  height: 480
+
+detection:
+  confidence_threshold: 0.5
+  model_prototxt: "models/MobileNetSSD_deploy.prototxt"
+  model_weights: "models/MobileNetSSD_deploy.caffemodel"
+  target_classes: []
+  preferred_target: "cpu"  # cpu or opencl
+  interval_seconds: 5
+
+spatial:
+  distance_thresholds:
+    close: 25
+    medium: 8
+
+audio:
+  cooldown_seconds: 4
+  speech_rate: 175
+  enabled: true
